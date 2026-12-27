@@ -1,0 +1,24 @@
+Clean-copy rerun transcript (2026-12-27)
+========================================
+$ cp -r pack-overlay /tmp/night27-clone/pack-overlay
+$ cd /tmp/night27-clone/pack-overlay/evidence/2026-12-27-overlay
+$ python3 harness/model.py --json-out /tmp/night27-clone/harness.json \
+    --log-out /tmp/night27-clone/harness.log
+harness_exit=0
+passed 58/58
+digest sha256:95a318c7dadc03d9a2b11c8810a8399c6e201cdef5c4cc796c3089ab67c53b5e
+
+$ cmp logs/harness.json /tmp/night27-clone/harness.json
+json_byte_identical
+$ cmp logs/harness.log /tmp/night27-clone/harness.log
+log_byte_identical
+$ sha256sum logs/harness.json /tmp/night27-clone/harness.json \
+    logs/harness.log /tmp/night27-clone/harness.log
+d49a5bc31eadf2ed6f541f17b8fb3512887bf997256b91c0a3173bc922944816  logs/harness.json
+d49a5bc31eadf2ed6f541f17b8fb3512887bf997256b91c0a3173bc922944816  /tmp/night27-clone/harness.json
+b9f7b1dcaef85289055c1e9820e1ecc3ea2f5f4ffbb9022365e399e7153d0109  logs/harness.log
+b9f7b1dcaef85289055c1e9820e1ecc3ea2f5f4ffbb9022365e399e7153d0109  /tmp/night27-clone/harness.log
+
+Result: harness output is deterministic; clean-copy rerun is
+byte-identical to the packaged logs. The harness is a synthetic
+stdlib model and does not execute postfiatd.
