@@ -1,0 +1,15 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  harness:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run synthetic overlay harness
+        run: |
+          python3 evidence/2026-12-27-overlay/harness/model.py | tee /tmp/harness.out
+          grep -Fx "passed 58/58" /tmp/harness.out
+          grep -Fx "digest sha256:95a318c7dadc03d9a2b11c8810a8399c6e201cdef5c4cc796c3089ab67c53b5e" /tmp/harness.out
+      - name: Verify manifest
+        working-directory: evidence/2026-12-27-overlay
+        run: sha256sum -c MANIFEST.sha256
