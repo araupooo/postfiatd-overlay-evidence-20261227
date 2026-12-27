@@ -1,0 +1,241 @@
+{
+  "digest_sha256": "95a318c7dadc03d9a2b11c8810a8399c6e201cdef5c4cc796c3089ab67c53b5e",
+  "executes_postfiatd": false,
+  "harness": "synthetic-stdlib-model",
+  "passed": 58,
+  "results": [
+    {
+      "case": "shared-value-symmetric",
+      "pass": true
+    },
+    {
+      "case": "shared-value-32-bytes",
+      "pass": true
+    },
+    {
+      "case": "shared-value-short-finished-rejected",
+      "pass": true
+    },
+    {
+      "case": "shared-value-identical-finished-rejected",
+      "pass": true
+    },
+    {
+      "case": "shared-value-mitm-differs",
+      "pass": true
+    },
+    {
+      "case": "handshake-good-accepted",
+      "pass": true
+    },
+    {
+      "case": "handshake-network-mismatch",
+      "pass": true
+    },
+    {
+      "case": "handshake-network-id-junk",
+      "pass": true
+    },
+    {
+      "case": "handshake-clock-21s-rejected",
+      "pass": true
+    },
+    {
+      "case": "handshake-clock-20s-accepted",
+      "pass": true
+    },
+    {
+      "case": "handshake-missing-signature",
+      "pass": true
+    },
+    {
+      "case": "handshake-bad-signature",
+      "pass": true
+    },
+    {
+      "case": "handshake-self-connection",
+      "pass": true
+    },
+    {
+      "case": "handshake-wrong-local-ip",
+      "pass": true
+    },
+    {
+      "case": "handshake-wrong-remote-ip",
+      "pass": true
+    },
+    {
+      "case": "handshake-bad-server-domain",
+      "pass": true
+    },
+    {
+      "case": "negotiate-highest-common",
+      "pass": true
+    },
+    {
+      "case": "negotiate-older-only",
+      "pass": true
+    },
+    {
+      "case": "negotiate-no-common",
+      "pass": true
+    },
+    {
+      "case": "parse-rejects-leading-zero",
+      "pass": true
+    },
+    {
+      "case": "parse-dedupes-sorts",
+      "pass": true
+    },
+    {
+      "case": "parse-rejects-major-1",
+      "pass": true
+    },
+    {
+      "case": "out-max-default-floor",
+      "pass": true
+    },
+    {
+      "case": "out-max-100-peers",
+      "pass": true
+    },
+    {
+      "case": "counts-inbound-cap",
+      "pass": true
+    },
+    {
+      "case": "counts-outbound-room",
+      "pass": true
+    },
+    {
+      "case": "counts-fixed-bypasses-cap",
+      "pass": true
+    },
+    {
+      "case": "backoff-fibonacci",
+      "pass": true
+    },
+    {
+      "case": "bootcache-no-prune-at-1000",
+      "pass": true
+    },
+    {
+      "case": "bootcache-prune-10pct",
+      "pass": true
+    },
+    {
+      "case": "livecache-new-insert",
+      "pass": true
+    },
+    {
+      "case": "livecache-higher-hops-duplicate-kept-low",
+      "pass": true
+    },
+    {
+      "case": "livecache-lower-hops-reinsert",
+      "pass": true
+    },
+    {
+      "case": "livecache-beyond-max-hops-dropped",
+      "pass": true
+    },
+    {
+      "case": "endpoints-per-msg-12",
+      "pass": true
+    },
+    {
+      "case": "connect-attempts-cap",
+      "pass": true
+    },
+    {
+      "case": "relay-normal-tx",
+      "pass": true
+    },
+    {
+      "case": "relay-pseudo-tx-blocked",
+      "pass": true
+    },
+    {
+      "case": "relay-squelched-blocked",
+      "pass": true
+    },
+    {
+      "case": "relay-reduce-idled-suppressed",
+      "pass": true
+    },
+    {
+      "case": "relay-no-reduce-idled-relayed",
+      "pass": true
+    },
+    {
+      "case": "sendq-under-target-ok",
+      "pass": true
+    },
+    {
+      "case": "sendq-at-drop-refuses",
+      "pass": true
+    },
+    {
+      "case": "sendq-sustained-disconnects",
+      "pass": true
+    },
+    {
+      "case": "message-header-sizes",
+      "pass": true
+    },
+    {
+      "case": "endpoints-gate-version",
+      "pass": true
+    },
+    {
+      "case": "endpoints-gate-oversize",
+      "pass": true
+    },
+    {
+      "case": "endpoints-gate-accept",
+      "pass": true
+    },
+    {
+      "case": "disposition-ok",
+      "pass": true
+    },
+    {
+      "case": "disposition-warn-at-5000",
+      "pass": true
+    },
+    {
+      "case": "disposition-drop-at-25000",
+      "pass": true
+    },
+    {
+      "case": "fee-heavy-peer-x13-drops",
+      "pass": true
+    },
+    {
+      "case": "fee-invalid-signature-x3-warns",
+      "pass": true
+    },
+    {
+      "case": "fee-warning-itself-below-warn",
+      "pass": true
+    },
+    {
+      "case": "decay-halves-per-window",
+      "pass": true
+    },
+    {
+      "case": "decay-two-windows-quarters",
+      "pass": true
+    },
+    {
+      "case": "gossip-minimum",
+      "pass": true
+    },
+    {
+      "case": "malformed-endpoints-charge-scales",
+      "pass": true
+    }
+  ],
+  "total": 58
+}
